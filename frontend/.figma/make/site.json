@@ -1,0 +1,10 @@
+{
+  "description": "Upload PDFs, Word documents, or text files and ask questions to quickly find useful answers, with conversations saved for easy reference.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
